@@ -1,0 +1,6 @@
+streamlit
+pandas
+qrcode[pil]
+opencv-python-headless
+numpy
+streamlit-google-auth
